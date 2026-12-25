@@ -1,6 +1,6 @@
 cask "splash-control" do
-  version "1.40.0"
-  sha256 "ee221d06bf0e0db01f5e369cd01e89097c3d21aad9928733a38f54a8da9aac69"
+  version "1.41.0"
+  sha256 "686f36c91c1bf1e80933318ea8911627f77f9b4207ad9727fccea9527b82e253"
 
   name "Splash Control"
   desc "Menu bar controller for the splash LLM server"
